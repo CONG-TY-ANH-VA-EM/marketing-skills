@@ -6,7 +6,7 @@
   "scripts": { "start": "node server.mjs", "test": "node test.mjs" },
   "dependencies": {
     "@graphed-inc/sdk": "^0.0.4",
-    "openai": "^4.77.0",
+    "openai": "^7.74.0",
     "pg": "^8.23.1"
   },
   "devDependencies": {
